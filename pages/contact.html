@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — EventHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html">
+        <span class="brand-mark">E</span> EventHub
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Product</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item ms-lg-3">
+            <button class="btn btn-ghost position-relative" id="savedBtn" type="button">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <span>Saved</span>
+              <span class="saved-count" id="savedCount">0</span>
+            </button>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <button class="btn btn-primary">List Event</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-content">
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <div class="container mb-5">
+      <div class="text-center mb-5">
+        <span class="eyebrow"><span class="pulse-dot"></span> Get In Touch</span>
+        <h1 class="section-title mt-3">Contact Us</h1>
+        <p class="hero-sub mx-auto">Have a question, an event idea, or partnership in mind? We'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-form-wrap">
+        <form id="contactForm">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <input type="text" class="form-control" placeholder="Your Name" required>
+            </div>
+            <div class="col-md-6">
+              <input type="email" class="form-control" placeholder="Email Address" required>
+            </div>
+            <div class="col-12">
+              <input type="text" class="form-control" placeholder="Subject">
+            </div>
+            <div class="col-12">
+              <textarea class="form-control" rows="5" placeholder="Your Message" required style="border-radius: 18px; resize: vertical;"></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="contact-info-grid">
+        <div class="contact-info-item">
+          <span class="ci-icon">📍</span>
+          <h4>Visit Us</h4>
+          <p class="text-muted mb-0">BGC High Street, Taguig<br>Metro Manila, Philippines</p>
+        </div>
+        <div class="contact-info-item">
+          <span class="ci-icon">📞</span>
+          <h4>Call Us</h4>
+          <p class="text-muted mb-0">+63 2 8123 4567<br>Mon–Fri, 9AM–6PM</p>
+        </div>
+        <div class="contact-info-item">
+          <span class="ci-icon">✉️</span>
+          <h4>Email Us</h4>
+          <p class="text-muted mb-0">hello@eventhub.ph<br>support@eventhub.ph</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ GALLERY SECTION ============ -->
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="eyebrow"><span class="pulse-dot"></span> Moments</span>
+        <h1 class="section-title mt-3">Event Gallery</h1>
+        <p class="hero-sub mx-auto">A glimpse into the unforgettable experiences we've helped bring to life.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="gallery-visual" style="background: linear-gradient(135deg, #ff8b7a, #d6336c);">🛍️</div>
+          <div class="gallery-caption">Night Market Bazaar <span>BGC High Street · Oct 2025</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-visual" style="background: linear-gradient(135deg, #fbbf24, #f97316);">🍜</div>
+          <div class="gallery-caption">Street Food Fest <span>Maginhawa · Sept 2025</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-visual" style="background: linear-gradient(135deg, #a855f7, #4c1d95);">🎵</div>
+          <div class="gallery-caption">Indie Sound Sessions <span>The Grey Room · Aug 2025</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-visual" style="background: linear-gradient(135deg, #06b6d4, #0e7490);">🎨</div>
+          <div class="gallery-caption">Modern Art Pop-up <span>Qube Gallery · Jul 2025</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-visual" style="background: linear-gradient(135deg, #c4ff61, #65a30d);">✨</div>
+          <div class="gallery-caption">Vintage Pop-up Shop <span>Poblacion · Jun 2025</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-visual" style="background: linear-gradient(135deg, #fb7185, #9f1239);">🧺</div>
+          <div class="gallery-caption">Weekend Farmers Market <span>Roxas Ave · May 2025</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-visual" style="background: linear-gradient(135deg, #f472b6, #9333ea);">☕</div>
+          <div class="gallery-caption">Coffee & Crafts Fair <span>Cubao Expo · Apr 2025</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-visual" style="background: linear-gradient(135deg, #38bdf8, #1e3a8a);">🌃</div>
+          <div class="gallery-caption">Neon Night Market <span>Circuit Makati · Mar 2025</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-visual" style="background: linear-gradient(135deg, #facc15, #b45309);">🎁</div>
+          <div class="gallery-caption">Handmade Holiday Market <span>Ayala Cebu · Dec 2024</span></div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <div class="footer-brand">
+            <span class="brand-mark">E</span> EventHub
+          </div>
+          <p class="footer-tag">Your city's heartbeat — one event at a time.</p>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Explore</h6>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Company</h6>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-3">
+          <h6>Stay in the loop</h6>
+          <div class="footer-sub">
+            <input type="email" placeholder="you@email.com">
+            <button aria-label="Subscribe">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; <span id="year"></span> EventHub. Made with ♥ for the curious.
+      </div>
+    </div>
+  </footer>
+
+  <aside class="saved-drawer" id="savedDrawer">
+    <div class="drawer-header">
+      <h4>Your Saved Events</h4>
+      <button class="drawer-close" id="drawerClose" aria-label="Close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="savedList"></div>
+  </aside>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>

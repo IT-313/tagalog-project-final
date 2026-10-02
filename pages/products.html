@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — EventHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html">
+        <span class="brand-mark">E</span> EventHub
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="products.html">Product</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item ms-lg-3">
+            <button class="btn btn-ghost position-relative" id="savedBtn" type="button">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <span>Saved</span>
+              <span class="saved-count" id="savedCount">0</span>
+            </button>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <button class="btn btn-primary">List Event</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ PRODUCT PAGE ============ -->
+  <main class="page-content">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="eyebrow"><span class="pulse-dot"></span> Our Products</span>
+        <h1 class="section-title mt-3">EventHub Products</h1>
+        <p class="hero-sub mx-auto">Everything you need to discover, host, and manage unforgettable events.</p>
+      </div>
+
+      <div class="product-grid">
+        <div class="product-card">
+          <span class="product-icon">🎟️</span>
+          <h3>Event Discovery</h3>
+          <p>Browse thousands of curated events — bazaars, concerts, workshops, and pop-ups — tailored to your interests and city.</p>
+          <div class="price-tag">Free</div>
+        </div>
+        <div class="product-card">
+          <span class="product-icon">📱</span>
+          <h3>Mobile App</h3>
+          <p>Take EventHub anywhere. Get real-time notifications, offline saved events, and one-tap ticket purchases.</p>
+          <div class="price-tag">Free Download</div>
+        </div>
+        <div class="product-card">
+          <span class="product-icon">🎫</span>
+          <h3>Ticket Manager</h3>
+          <p>Sell tickets, track attendees, and manage check-ins with our powerful organizer dashboard.</p>
+          <div class="price-tag">₱499 / month</div>
+        </div>
+        <div class="product-card">
+          <span class="product-icon">📊</span>
+          <h3>Analytics Suite</h3>
+          <p>Understand your audience with real-time insights on views, saves, and conversions.</p>
+          <div class="price-tag">₱899 / month</div>
+        </div>
+        <div class="product-card">
+          <span class="product-icon">🤝</span>
+          <h3>Vendor Network</h3>
+          <p>Connect with local vendors, sponsors, and partners to grow your event ecosystem.</p>
+          <div class="price-tag">₱299 / month</div>
+        </div>
+        <div class="product-card">
+          <span class="product-icon">🛡️</span>
+          <h3>Event Insurance</h3>
+          <p>Protect your event with flexible coverage plans — cancellation, liability, and weather protection.</p>
+          <div class="price-tag">From ₱1,200</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <div class="footer-brand">
+            <span class="brand-mark">E</span> EventHub
+          </div>
+          <p class="footer-tag">Your city's heartbeat — one event at a time.</p>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Explore</h6>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Company</h6>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-3">
+          <h6>Stay in the loop</h6>
+          <div class="footer-sub">
+            <input type="email" placeholder="you@email.com">
+            <button aria-label="Subscribe">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; <span id="year"></span> EventHub. Made with ♥ for the curious.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Saved drawer -->
+  <aside class="saved-drawer" id="savedDrawer">
+    <div class="drawer-header">
+      <h4>Your Saved Events</h4>
+      <button class="drawer-close" id="drawerClose" aria-label="Close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="savedList"></div>
+  </aside>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>
