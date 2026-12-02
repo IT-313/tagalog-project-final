@@ -1454,3 +1454,17 @@ footer a:hover { color: var(--coral-400); }
     background: #ffc107;
 }
 }
+
+@media screen and (max-width: 375px) {
+    nav.navbar.bg-white {
+        --bs-bg-opacity: 1;
+        background-color: #8364089e !important;
+    }
+    
+.hero {
+    position: relative;
+    padding: 160px 20px 100px;
+    overflow: hidden;
+    background: #ffc107;
+}
+}
